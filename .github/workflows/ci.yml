@@ -16,7 +16,7 @@ jobs:
       - run: pip install -e ".[dev]"
       - name: Lint
         run: ruff check . && ruff format --check .
-      - name: Testes (sem chamar a API: usam a linha de base e um cliente falso)
+      - name: "Testes (sem chamar a API: usam a linha de base e um cliente falso)"
         run: pytest -q
       - name: Pipeline completo com a linha de base por regras
         run: enrichment run --provider regras
